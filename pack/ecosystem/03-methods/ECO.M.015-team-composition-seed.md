@@ -122,7 +122,7 @@ Founder(s)
 
 | Роль | Текущее | Потребность |
 |------|---------|------------|
-| Founder/Strategist | Tseren | ✅ |
+| Founder/Strategist | пилот | ✅ |
 | Engineering | AI-augmented (Claude Code) | ⚠️ Engineer #1 при масштабировании |
 | Community/Ops | Клуб, бот | ⚠️ Community manager при росте |
 | Content/Growth | Founder-led | ⚠️ Content/growth hire при GTM |
