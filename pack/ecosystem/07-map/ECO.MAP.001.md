@@ -104,7 +104,7 @@ generated: true
 | ECO.M.019 | Revenue Based Financing | — | active |
 | ECO.M.020 | Dual-channel distribution | — | draft |
 | ECO.M.021 | Educational Funnel By Mastery Stages | Educational product funnel by mastery stages with stage-gates and dual addressing — pattern для проектирования образовательного продукта как линейной воронки ступеней мастерства | draft |
-| ECO.M.022 | Lead To Buyer | Метод перехода Лида из состояния 'прошёл первый контакт' в граничное состояние 'покупатель' — момент, когда изменяется представление Лида о мире/себе (Алёна, система 1) | draft |
+| ECO.M.022 | Lead To Buyer | Метод перехода Лида из состояния 'прошёл первый контакт' в граничное состояние 'покупатель' — момент, когда изменяется представление Лида о мире/себе (руководитель продвижения, система 1) | draft |
 | ECO.M.023 | Buyer To Member | Метод перехода из граничного состояния 'покупатель' в базовое членство ECO.SYS.002/003 — гейт качества клуба, отделяющий факт покупки от факта членства | draft |
 | ECO.M.024 | Lead Persona Verification | Адверсариальная проверка материалов Воронки продвижения через банк персон-скептиков Лида перед публикацией — контроль качества коммуникации, не гейт | draft |
 | ECO.M.025 | Outcome Tags for Support Log | — | active |
