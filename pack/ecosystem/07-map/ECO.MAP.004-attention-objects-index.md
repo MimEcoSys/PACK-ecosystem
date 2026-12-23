@@ -97,7 +97,7 @@ related:
 | Система (как в документе 4) | Описание |
 |---|---|
 | IWE по шаблону | DP.ARCH.001 §4.2, §5.2 |
-| Open (Open Aisystant, Open МИМ), Plus (Aisystant MCP, MIM MCP), переходный шлюз mcp.aisystant.com | DP.ARCH.001 §7; тестовый MCP Библиотеки методов и модуль подсистемы «Библиотекарь» пока не описаны |
+| Open (Open Aisystant, Open МИМ), Plus (Aisystant MCP, MIM MCP), переходный шлюз mcp.aisystant.com | DP.ARCH.001 §7; Библиотека методов за адресом open.aisystant.com — модуль method-library подсистемы «Библиотекарь», DP.ARCH.001 §4.1, §5.1 |
 | Стенд iwe.system-school.ru | DP.ARCH.001 §2, §4.2 |
 | Бот МИМ | DP.ARCH.001 §5.1 |
 | Сайты платформы | DP.ARCH.001 §5.1; функция — подсистема «Витрина», §4.1 |
