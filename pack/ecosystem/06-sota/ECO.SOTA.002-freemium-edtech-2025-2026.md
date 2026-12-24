@@ -1,6 +1,7 @@
 ---
 id: ECO.SOTA.002
 name: "Freemium Models in EdTech (2025-2026)"
+name_ru: Freemium модели в EdTech (2025-2026)
 type: sota
 status: active
 created: 2026-03-23

@@ -1,6 +1,7 @@
 ---
 id: ECO.SOTA.001
 name: "EdTech Seed Funding Environment (2024-2026)"
+name_ru: Рынок EdTech Seed-инвестиций (2024-2026)
 type: sota
 status: active
 created: 2026-03-23

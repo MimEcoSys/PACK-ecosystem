@@ -1,6 +1,7 @@
 ---
 id: ECO.M.002
 name: "Canvas Selection Method"
+name_ru: Метод выбора канвы
 type: method
 status: active
 created: 2026-03-23
