@@ -1,6 +1,7 @@
 ---
 id: ECO.MAP.002
 name: S2R Domain View
+name_ru: "Обзор домена S2R: экосистема развития интеллекта"
 scope: full-pack
 generated: true
 ---

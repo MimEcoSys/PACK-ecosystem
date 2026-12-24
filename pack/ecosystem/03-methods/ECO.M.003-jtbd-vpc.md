@@ -1,6 +1,7 @@
 ---
 id: ECO.M.003
 name: "Jobs-to-be-Done + Value Proposition Canvas Integration"
+name_ru: Совмещение Jobs-to-be-Done и канвы ценностного предложения
 type: method
 status: active
 created: 2026-03-23

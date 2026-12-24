@@ -1,6 +1,7 @@
 ---
 id: ECO.D.003
 name: "Education ≠ Intelligence Development"
+name_ru: Образование ≠ развитие интеллекта
 type: distinction
 status: active
 created: 2026-03-24
