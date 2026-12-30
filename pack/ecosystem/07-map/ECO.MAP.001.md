@@ -1,6 +1,7 @@
 ---
 id: ECO.MAP.001
 name: Pack Navigation Map
+name_ru: Карта навигации по паку
 summary: Auto-generated navigation map of all pack entities
 scope: full-pack
 created: 2026-11-04
@@ -316,7 +317,6 @@ generated: true
 | ECO.M.019 | 160 |
 | ECO.M.020 | 160 |
 | ECO.M.023 | 160 |
-| ECO.M.024 | 160 |
 | ECO.M.025 | 160 |
 | ECO.M.026 | 160 |
 | ECO.M.027 | 160 |

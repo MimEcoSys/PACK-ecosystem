@@ -1,6 +1,7 @@
 ---
 id: ECO.MAP.002
 name: S2R Domain View
+name_ru: "Обзор домена S2R: экосистема развития интеллекта"
 scope: full-pack
 generated: true
 ---
@@ -60,4 +61,4 @@ generated: true
 - `05-failure-modes/ECO.FM.003-superiority-claim-without-dataset.md` — нет тега `s2r_families`
 
 ---
-*Generated on 2026-12-30 22:00*
+*Generated on 2026-12-30 22:08*
