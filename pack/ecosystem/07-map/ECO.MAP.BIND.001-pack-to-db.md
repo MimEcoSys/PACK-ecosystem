@@ -28,8 +28,8 @@ Pack-тип (`ECO.SYS.001-lead.md`) ≠ DB-таблица (`lead.LEAD`) ≠ DB-�
 
 | Состояние Pack | Таблица(ы) Neon | Колонки / условие | Комментарий |
 |---|---|---|---|
-| 1 холодный | `#11 lead.LEAD` | `lead_id`, `email`, `tg_username`, `first_seen_at`, `self_declaration` | Строка создаётся landing/acquisition-funnel до регистрации в Ory |
-| 2 прошёл первый контакт/диагностику | `#11 lead.FUNNEL_RECORD` | `lead_id`, `event_type`, `occurred_at`, `payload` | Прогресс по воронке фиксируется как запись, не смена статуса LEAD |
+| 1 присматривается | `#11 lead.LEAD`, после регистрации `#1 persona.ACCOUNT` | `lead_id`, `email`, `tg_username`, `first_seen_at`, `self_declaration` | Нужен контакт (`email` или `tg_username`). Строка создаётся до регистрации в Ory; после регистрации человек остаётся лидом, пока не оплатил |
+| 2 попробовал | `#11 lead.FUNNEL_RECORD` | `lead_id`, `event_type`, `occurred_at`, `payload` | Прогресс фиксируется как запись, не смена статуса LEAD. Событие «сделал первую версию» в карте пока не названо |
 | 3 покупатель (граничное) | `#11 lead.CLAIM` + `#3 payment.PAYMENT` | `CLAIM.account_id`, `PAYMENT.status = 'succeeded'` | Композитное событие, не отдельная строка с собственным жизненным циклом (см. §Гап-матрица, п.1) |
 
 ### ECO.SYS.002 Сообщество
