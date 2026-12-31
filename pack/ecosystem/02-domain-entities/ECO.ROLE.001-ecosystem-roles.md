@@ -209,7 +209,7 @@ related:
 
 **Методы Pack:** ECO.M.008 (Build vs Buy vs Partner), ECO.M.009 (Developer Experience), ECO.SOTA.004 (Composable Tools)
 
-**Связь с PACK-digital-platform:** F8 описывает решения об инструментах на уровне экосистемы. Детали реализации — в DP.
+**Связь с PACK-digital-platform:** F8 описывает решения об инструментах в масштабе экосистемы. Детали реализации — в DP.
 
 ---
 

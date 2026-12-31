@@ -56,7 +56,7 @@ _(Optional, WP-448 Ф12) Какие конкурирующие давления 
 
 | Блок | Содержание |
 |------|-----------|
-| **Arena** | JTBD на уровне экосистемы (не одного продукта) |
+| **Arena** | JTBD в масштабе экосистемы (не одного продукта) |
 | **Entities** | Типы участников (до 5) |
 | **Value Propositions** | Отдельный VP для каждого типа участника |
 | **Interactions** | Ключевые взаимодействия между участниками |
@@ -88,7 +88,7 @@ _(Optional, WP-448 Ф12) Какие конкурирующие давления 
 
 | Шаг | Действие | Canvas |
 |-----|---------|--------|
-| 1 | **Arena Definition** | Определить JTBD на уровне экосистемы |
+| 1 | **Arena Definition** | Определить JTBD в масштабе экосистемы |
 | 2 | **Ecosystem Mapping** | Ecosystem Canvas: участники, обмены |
 | 3 | **Strategy Design** | Platform Strategy Model: VP по сторонам, governance |
 | 4 | **Flywheel Design** | Flywheel Sketching: self-reinforcing loop |
